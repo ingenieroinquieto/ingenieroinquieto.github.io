@@ -21,7 +21,7 @@
 
   document.querySelectorAll('svg[data-conjunto]').forEach((svg, n) => {
     const id = 'c' + n;
-    const grande = svg.id === 'dibujo';
+    const grande = svg.id === 'dibujo' || 'scroll' in svg.dataset;
     const lista = piezas(id);
     svg.setAttribute('viewBox', grande ? '-90 -200 920 350' : '80 -160 440 320');
     const trama = (k, giro, paso) => `<pattern id="${id}${k}" width="${paso}" height="${paso}" patternUnits="userSpaceOnUse" patternTransform="rotate(${giro})"><rect width="${paso}" height="${paso}" fill="#fff"/><path d="M0 0V${paso}" stroke="#14161a" stroke-width="2"/></pattern>`;
@@ -35,6 +35,16 @@
       svg.querySelectorAll('.num').forEach(e => e.setAttribute('opacity', v < 0.5 ? 0 : 1)); // montado, los globos se solapan
     };
     mover(+svg.dataset.conjunto);
-    if (grande) document.getElementById('despiece').addEventListener('input', e => mover(+e.target.value));
+    if (svg.id === 'dibujo') document.getElementById('despiece').addEventListener('input', e => mover(+e.target.value));
+    // En la portada se despieza al bajar por la página
+    if ('scroll' in svg.dataset && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+      const avance = () => {
+        const r = svg.getBoundingClientRect(), a = (innerHeight * 0.8 - r.top) / (innerHeight * 0.55), v = Math.min(1, Math.max(0, a));
+        mover(v * v * (3 - 2 * v));
+      };
+      addEventListener('scroll', () => requestAnimationFrame(avance), { passive: true });
+      addEventListener('resize', avance);
+      avance();
+    }
   });
 }
