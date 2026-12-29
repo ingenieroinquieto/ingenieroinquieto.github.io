@@ -2,113 +2,106 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inquieto Studio · Vídeos técnicos animados</title>
-<meta name="description" content="Vídeos animados 2D que explican productos industriales, energía y tecnología, hechos por un estudiante de ingeniería eléctrica. Guion con datos verificados, entrega en días.">
-<style>
-:root{--bg:#f7f8fa;--card:#fff;--ink:#14171c;--muted:#5b6470;--line:#e3e6ea;--accent:#e8590c;--accent-ink:#fff;--soft:#fff1e8}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1215;--card:#171b20;--ink:#eef1f4;--muted:#9aa4ae;--line:#262c33;--accent:#ff7a33;--accent-ink:#120800;--soft:#2a1a10}}
-:root[data-theme="dark"]{--bg:#0f1215;--card:#171b20;--ink:#eef1f4;--muted:#9aa4ae;--line:#262c33;--accent:#ff7a33;--accent-ink:#120800;--soft:#2a1a10}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{font-weight:800;letter-spacing:-.02em}.logo span{color:var(--accent)}
-a{color:inherit}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.hero{padding:48px 0 32px}
-.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;letter-spacing:-.03em;margin:0 0 16px;max-width:780px}
-.hero p{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 0 24px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-section{padding:40px 0;border-top:1px solid var(--line)}
-h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 20px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted)}
-.n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:800;margin-bottom:10px}
-.videos{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.videos a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none}
-.videos small{color:var(--muted)}
-.price{font-size:2rem;font-weight:800;margin:8px 0}
-.card ul{padding-left:18px;margin:12px 0 0;color:var(--muted)}
-.card.top{border:2px solid var(--accent)}
-.tag{font-size:.75rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
-summary{font-weight:700;cursor:pointer}
-details p{color:var(--muted);margin:10px 0 0}
-footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ingeniero Inquieto</title>
+<meta name="description" content="Máquinas, obras y trucos cotidianos explicados con física real. Vídeos, Shorts y publicaciones de ingeniería en español.">
+<link rel="canonical" href="https://ingenieroinquieto.github.io/">
+<meta property="og:title" content="Ingeniero Inquieto">
+<meta property="og:description" content="Máquinas imposibles, explicadas con física real.">
+<meta property="og:image" content="https://ingenieroinquieto.github.io/img/compartir.jpg">
+<meta property="og:url" content="https://ingenieroinquieto.github.io/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono_app_180.png">
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="logo">Inquieto<span>Studio</span></div>
-  <a class="btn ghost" href="#contacto">Pedir presupuesto</a>
+<header class="portada">
+  <svg class="horizonte" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#e65605"><path d="M0 200V150H60V120H130V150H170V60H190V150H215V80H233V150H300V105L350 85V105L400 85V105L450 85V200Z"/>
+      <path d="M1010 200V128H1060C1068 100 1064 80 1058 62H1128C1122 80 1118 100 1126 128H1140C1148 100 1144 80 1138 62H1208C1202 80 1198 100 1206 128H1290V90H1308V128H1440V200Z"/>
+      <path d="M494 200L497.0 60H503.0L506 200ZM579.9 200L582.45 85H587.55L590.1 200Z"/></g>
+    <g fill="none" stroke="#e65605" stroke-linecap="round"><path stroke-width="5" d="M500 60L511 13M500 60L535 93M500 60L454 74M585 85L593 48M585 85L613 111M585 85L549 96"/>
+      <path stroke-width="7" d="M620 150H1010M700 200V60M930 200V60"/><path stroke-width="3" d="M620 148Q670 130 700 62Q815 200 930 62Q960 130 1010 148M730 112V150M760 130V150M870 130V150M900 112V150"/></g>
+    <path fill="#14161a" d="M0 200V178H1440V200Z"/>
+  </svg>
+  <svg class="grua" viewBox="0 0 1440 1400" aria-hidden="true">
+    <circle cx="960" cy="400" r="225" fill="#ff8f4d"/>
+    <g fill="none" stroke="#14161a" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="4" d="M1225 170L1275 220M1275 170L1225 220M1225 170H1275M1225 220L1275 270M1275 220L1225 270M1225 220H1275M1225 270L1275 320M1275 270L1225 320M1225 270H1275M1225 320L1275 370M1275 320L1225 370M1225 320H1275M1225 370L1275 420M1275 370L1225 420M1225 370H1275M1225 420L1275 470M1275 420L1225 470M1225 420H1275M1225 470L1275 520M1275 470L1225 520M1225 470H1275M1225 520L1275 570M1275 520L1225 570M1225 520H1275M1225 570L1275 620M1275 570L1225 620M1225 570H1275M1225 620L1275 670M1275 620L1225 670M1225 620H1275M1225 670L1275 720M1275 670L1225 720M1225 670H1275M1225 720L1275 770M1275 720L1225 770M1225 720H1275M1225 770L1275 820M1275 770L1225 820M1225 770H1275M1225 820L1275 870M1275 820L1225 870M1225 820H1275M1225 870L1275 920M1275 870L1225 920M1225 870H1275M1225 920L1275 970M1275 920L1225 970M1225 920H1275M1225 970L1275 1020M1275 970L1225 1020M1225 970H1275M1225 1020L1275 1070M1275 1020L1225 1070M1225 1020H1275M1225 1070L1275 1120M1275 1070L1225 1120M1225 1070H1275M1225 1120L1275 1170M1275 1120L1225 1170M1225 1120H1275M1225 1170L1275 1220M1275 1170L1225 1220M1225 1170H1275M1225 1220L1275 1270M1275 1220L1225 1270M1225 1220H1275M1225 1270L1275 1320M1275 1270L1225 1320M1225 1270H1275M1225 1320L1275 1370M1275 1320L1225 1370M1225 1320H1275M1225 1370L1275 1420M1275 1370L1225 1420M1225 1370H1275M700 150L720 112L740 150L760 112L780 150L800 112L820 150L840 112L860 150L880 112L900 150L920 112L940 150L960 112L980 150L1000 112L1020 150L1040 112L1060 150L1080 112L1100 150L1120 112L1140 150L1160 112L1180 150L1200 112L1220 150M1275 150L1295 124L1315 150L1335 124L1355 150L1375 124L1395 150L1415 124L1435 150"/>
+      <path stroke-width="8" d="M1225 150V1400M1275 150V1400M700 150H1440M720 112H1225M1275 124H1440M1225 150L1250 30L1275 150"/>
+      <path stroke-width="4" d="M1250 32L860 112M1250 32L1420 124"/>
+    </g>
+    <path fill="#14161a" d="M1360 150H1430V215H1360ZM1176 156H1222V206H1188L1176 190ZM935 146H985V164H935Z"/><path fill="#ffb98f" d="M1186 164H1204V188H1186Z"/>
+    <g class="carga"><path d="M948 160V214M972 160V214" stroke="#14161a" stroke-width="4"/><path d="M940 212H980V232L960 246L940 232Z" fill="#14161a"/><path d="M960 240V268" stroke="#14161a" stroke-width="9"/>
+      <circle id="ojo" cx="960" cy="400" r="78" fill="#fff"/><path fill="#14161a" d="M1075.4 458.8C1075.4 458.1 1075.5 457.3 1075.5 456.6L1075.5 343.5C1075.5 337.2 1072.2 331.4 1066.7 328.3L968.8 271.7C963.3 268.6 956.7 268.6 951.2 271.7L853.3 328.3C847.8 331.4 844.5 337.2 844.5 343.5L844.5 456.6C844.5 462.8 847.8 468.6 853.3 471.7L951.2 528.3C956.7 531.4 963.3 531.4 968.8 528.3L1008.7 505.2L1003.9 500.4C995.0 491.5 990.8 479.0 992.6 466.6C960.0 482.5 920.8 472.5 899.7 443.1C878.6 413.6 882.0 373.2 907.6 347.6C933.2 322.0 973.6 318.6 1003.1 339.7C1032.5 360.8 1042.5 400.0 1026.6 432.6C1039.0 430.8 1051.5 435.0 1060.4 443.9ZM1014.9 489.4C1005.4 479.9 1005.4 464.4 1014.9 454.9C1024.4 445.4 1039.9 445.4 1049.4 454.9L1111.8 517.3C1121.3 526.8 1121.3 542.3 1111.8 551.8C1102.3 561.3 1086.8 561.3 1077.3 551.8Z"/><g id="pupila"><circle cx="960" cy="400" r="37" fill="#14161a"/><circle cx="973" cy="387" r="9" fill="#fff"/></g></g>
+  </svg>
+  <div class="barra">
+    <a class="marca" href="./"><img src="img/logotipo_negro.svg" alt="Ingeniero Inquieto"></a>
+    <nav aria-label="Principal"><a href="#videos">Vídeos</a><a href="#publicaciones">Publicaciones</a><a href="#redes">Redes</a><a href="studio/">Studio</a></nav>
+  </div>
+  <div>
+    <h1>Ingeniero<br>Inquieto</h1>
+    <p>Máquinas imposibles y trucos cotidianos, explicados con física real.</p>
+    <div class="botones">
+      <a class="boton negro" href="https://www.youtube.com/@IngenieroInquieto">Ver el canal en YouTube</a>
+      <a class="boton linea" href="libro.html">Libro de dibujo industrial</a>
+    </div>
+  </div>
 </header>
 
-<div class="hero">
-  <h1>Vídeos animados que explican tu tecnología sin errores técnicos</h1>
-  <p>Estudio ingeniería eléctrica y electrónica industrial. Convierto tu producto, proceso o instalación en un vídeo 2D claro de 30 a 120 segundos, con datos comprobados. Para la web, ferias, comerciales y redes.</p>
-  <div class="cta">
-    <a class="btn" href="#contacto">Cuéntame tu proyecto</a>
-    <a class="btn ghost" href="https://www.youtube.com/@IngenieroInquieto/shorts" target="_blank" rel="noopener">Ver ejemplos</a>
+<main>
+<section class="banda" id="videos"><div class="caja">
+  <div class="cabeza"><h2>Shorts para empezar</h2><a href="https://www.youtube.com/@IngenieroInquieto/shorts">Todos los Shorts</a></div>
+  <div class="shorts">
+    <a href="https://www.youtube.com/shorts/0bLSOEj6Z0c"><img src="img/s_curvas.jpg" alt="" loading="lazy"><h3>¿Por qué los aviones vuelan en curva en el mapa?</h3></a>
+    <a href="https://www.youtube.com/shorts/6k7DfqIdQbU"><img src="img/s_suez.jpg" alt="" loading="lazy"><h3>El barco que bloqueó el Canal de Suez</h3></a>
+    <a href="https://www.youtube.com/shorts/VXQdvqPMHEU"><img src="img/s_planeo.jpg" alt="" loading="lazy"><h3>El avión que se quedó sin combustible y aterrizó planeando</h3></a>
+    <a href="https://www.youtube.com/shorts/bMnFz7gezSg"><img src="img/s_pista.jpg" alt="" loading="lazy"><h3>La carretera que cruza una pista de aterrizaje</h3></a>
+    <a href="https://www.youtube.com/shorts/2_Mehd5uSB4"><img src="img/s_pisa.jpg" alt="" loading="lazy"><h3>¿Qué pasaría si la Torre de Pisa siguiera cayendo?</h3></a>
+    <a href="https://www.youtube.com/shorts/sn2uaL-Swes"><img src="img/s_moneda.jpg" alt="" loading="lazy"><h3>¿Una moneda lanzada desde el Empire State puede matar?</h3></a>
+    <a href="https://www.youtube.com/shorts/aVjCDqaGZMY"><img src="img/s_apagon.jpg" alt="" loading="lazy"><h3>¿Por qué se apagó España entera?</h3></a>
+    <a href="https://www.youtube.com/shorts/QQd5mR1HkD0"><img src="img/s_panama.jpg" alt="" loading="lazy"><h3>¿Qué pasaría si el canal de Panamá se queda sin agua?</h3></a>
   </div>
-</div>
+</div></section>
 
-<section>
-  <h2>Por qué no un animador genérico</h2>
-  <div class="grid">
-    <div class="card"><h3>La física, bien</h3><p>Entiendo lo que explico: electricidad, energía, máquinas y control. No tienes que corregir el guion.</p></div>
-    <div class="card"><h3>Datos con fuente</h3><p>Cada cifra del guion está verificada. Tu marca no queda mal delante de un cliente técnico.</p></div>
-    <div class="card"><h3>Rápido</h3><p>De 3 a 7 días desde que apruebas el guion, con subtítulos y versión vertical si la necesitas.</p></div>
+<section class="banda oscura"><div class="caja">
+  <div class="cabeza"><h2>Con más calma</h2><a href="https://www.youtube.com/@IngenieroInquieto/videos">Todos los vídeos largos</a></div>
+  <div class="largos">
+    <a href="https://www.youtube.com/watch?v=zwtFsKb-mZg"><img src="img/03_gruas.jpg" alt="" loading="lazy"><h3>Las 5 grúas más grandes del mundo: ¿cómo no se caen?</h3></a>
+    <a href="https://www.youtube.com/watch?v=Dym3-hBTlB0"><img src="img/04_tuneladoras.jpg" alt="" loading="lazy"><h3>Las tuneladoras más grandes: ¿cómo no hunden la ciudad?</h3></a>
+    <a href="https://www.youtube.com/watch?v=1AmykZ-zBSg"><img src="img/05_rompehielos.jpg" alt="" loading="lazy"><h3>Los rompehielos nucleares: ¿cómo rompen 3 metros de hielo?</h3></a>
   </div>
-</section>
+</div></section>
 
-<section>
-  <h2>Ejemplos</h2>
-  <div class="videos">
-    <a href="https://www.youtube.com/@IngenieroInquieto/shorts" target="_blank" rel="noopener"><strong>¿Por qué la Torre de Pisa no se cae?</strong><br><small>Short divulgativo · 2D</small></a>
-    <a href="https://www.youtube.com/@IngenieroInquieto/shorts" target="_blank" rel="noopener"><strong>¿Por qué zumban los transformadores?</strong><br><small>Electricidad · 2D</small></a>
-    <a href="https://www.youtube.com/@IngenieroInquieto/videos" target="_blank" rel="noopener"><strong>Los rompehielos nucleares más grandes</strong><br><small>Documental de 9 min · ES + EN</small></a>
+<section class="banda naranja" id="publicaciones"><div class="caja dos">
+  <div>
+    <h2>Dibujo industrial, pieza a pieza</h2>
+    <p>Un libro para aprender a leer y dibujar conjuntos mecánicos: cortes, roscas, uniones, despieces y transmisiones. Está en preparación.</p>
+    <div class="botones"><a class="boton negro" href="libro.html">Ver el libro</a></div>
+    <p>Las próximas publicaciones, gratuitas y de pago, aparecerán también aquí.</p>
   </div>
-</section>
+  <a class="lamina" href="libro.html" aria-label="Abrir la página del libro"><svg data-conjunto="0" role="img" aria-label="Corte de un soporte con eje, rodamiento, tuerca y tapa"></svg></a>
+</div></section>
 
-<section>
-  <h2>Cómo trabajamos</h2>
-  <div class="grid">
-    <div class="card"><div class="n">1</div><h3>Me cuentas el objetivo</h3><p>Producto, público y dónde se verá. Me pasas fichas técnicas o tu web.</p></div>
-    <div class="card"><div class="n">2</div><h3>Apruebas el guion</h3><p>Te envío el guion con las escenas. No animo nada hasta que lo apruebas.</p></div>
-    <div class="card"><div class="n">3</div><h3>Animación y voz</h3><p>Animación 2D con rótulos, cotas y cifras animadas, y voz en off en español o inglés.</p></div>
-    <div class="card"><div class="n">4</div><h3>Entrega y revisiones</h3><p>Recibes el vídeo listo para publicar y las revisiones incluidas en tu paquete.</p></div>
+<section class="banda oscura" id="redes"><div class="caja">
+  <h2>Sígueme</h2>
+  <div class="redes">
+    <a href="https://www.youtube.com/@IngenieroInquieto"><strong>YouTube</strong><span>@IngenieroInquieto · Shorts y vídeos largos</span></a>
+    <a href="https://www.tiktok.com/@ingenieroinquieto4"><strong>TikTok</strong><span>@ingenieroinquieto4 · Vídeos cortos</span></a>
+    <a href="mailto:ingenieroinquieto@gmail.com"><strong>Correo</strong><span>ingenieroinquieto@gmail.com</span></a>
   </div>
-</section>
+</div></section>
 
-<section>
-  <h2>Precios de lanzamiento</h2>
-  <div class="grid">
-    <div class="card"><span class="tag">Básico</span><div class="price">90 €</div><p>Hasta 30 s</p><ul><li>Guion técnico</li><li>Animación 2D y voz</li><li>Subtítulos en español</li><li>1 revisión · 3 días</li></ul></div>
-    <div class="card top"><span class="tag">Estándar · el más pedido</span><div class="price">190 €</div><p>Hasta 60 s</p><ul><li>Guion con datos verificados</li><li>Animación 2D y voz</li><li>Subtítulos ES + EN</li><li>2 revisiones · 5 días</li></ul></div>
-    <div class="card"><span class="tag">Premium</span><div class="price">390 €</div><p>Hasta 120 s</p><ul><li>Todo lo del Estándar</li><li>Versión vertical para redes</li><li>Pista de audio en inglés</li><li>3 revisiones · 7 días</li></ul></div>
-  </div>
-  <p style="color:var(--muted);margin-top:16px">Extras: +50 € por cada 30 s más · +40 € por idioma adicional · +60 € entrega urgente en 48 h.</p>
-</section>
+<section class="banda"><div class="caja dos alto">
+  <div><h2>Quién hay detrás</h2><p>Un estudiante de ingeniería eléctrica y electrónica industrial. Me gusta entender cómo funcionan las cosas y contarlo sin inventarme los números.</p></div>
+  <div><h2>¿Tienes una empresa?</h2><p>En Inquieto Studio hago vídeos animados que explican productos, procesos e instalaciones técnicas.</p><div class="botones"><a class="boton negro" href="studio/">Ver Inquieto Studio</a></div></div>
+</div></section>
+</main>
 
-<section>
-  <h2>Preguntas frecuentes</h2>
-  <details><summary>¿La voz es real o sintética?</summary><p>Sintética, de alta calidad, en español o inglés. Si lo prefieres, puedes poner tu propia locución y la sincronizo.</p></details>
-  <details><summary>¿De quién son los derechos del vídeo?</summary><p>Tuyos una vez pagado. Solo lo uso como ejemplo de trabajo si me lo permites.</p></details>
-  <details><summary>¿Hacéis cálculos o proyectos técnicos?</summary><p>No. Los vídeos son divulgativos y comerciales; no sustituyen un proyecto firmado por un técnico competente.</p></details>
-  <details><summary>¿Y si el vídeo no me convence?</summary><p>Antes de animar apruebas el guion, y después tienes las revisiones de tu paquete. No se empieza a animar sin tu visto bueno.</p></details>
-</section>
-
-<section id="contacto">
-  <h2>Cuéntame tu proyecto</h2>
-  <p style="color:var(--muted);max-width:620px">Escríbeme qué quieres explicar, para quién y en qué plazo. Te respondo en menos de 24 h con una propuesta y un primer esbozo del guion.</p>
-  <div class="cta"><a class="btn" href="mailto:ingenieroinquieto@gmail.com?subject=Presupuesto%20v%C3%ADdeo%20t%C3%A9cnico">Escribir un email</a></div>
-</section>
-
-<footer>© 2026 Inquieto Studio · Vídeos técnicos animados · Divulgación: <a href="https://www.youtube.com/@IngenieroInquieto" target="_blank" rel="noopener">@IngenieroInquieto</a></footer>
-</div>
+<footer class="pie"><div><span>Ingeniero Inquieto</span><span>Algunas imágenes están generadas con IA con fines ilustrativos.</span><span>Esta web no usa cookies.</span></div></footer>
+<script src="conjunto.js"></script>
+<script src="portada.js"></script>
 </body>
 </html>
