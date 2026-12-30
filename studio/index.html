@@ -2,14 +2,14 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inquieto Studio · Vídeos técnicos animados</title>
-<meta name="description" content="Vídeos animados 2D que explican productos industriales, energía y tecnología, hechos por un estudiante de ingeniería eléctrica. Guion con datos verificados, entrega en días.">
+<title>Inquieto Studio · Vídeos técnicos en 3D y 2D</title>
+<meta name="description" content="Vídeos animados en 3D y 2D que explican productos industriales, energía y tecnología, de 30 segundos a 10 minutos. Hechos por un estudiante de ingeniería eléctrica y electrónica industrial.">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../img/icono_app_180.png">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
 <div class="wrap">
@@ -19,12 +19,16 @@
 </header>
 
 <div class="hero">
-  <h1>Vídeos animados que explican tu tecnología sin errores técnicos</h1>
-  <p>Estudio ingeniería eléctrica y electrónica industrial. Convierto tu producto, proceso o instalación en un vídeo 2D claro de 30 a 120 segundos, con datos comprobados. Para la web, ferias, comerciales y redes.</p>
+  <h1>Vídeos en 3D que explican tu tecnología sin errores técnicos</h1>
+  <p>Estudio ingeniería eléctrica y electrónica industrial. Convierto tu producto, proceso o instalación en un vídeo animado en 3D o 2D, de 30 segundos a 10 minutos y con datos comprobados.</p>
   <div class="cta">
     <a class="btn" href="#contacto">Cuéntame tu proyecto</a>
-    <a class="btn ghost" href="https://www.youtube.com/@IngenieroInquieto/shorts" target="_blank" rel="noopener">Ver ejemplos</a>
+    <a class="btn ghost" href="#precios">Ver precios</a>
   </div>
+  <figure class="muestra">
+    <video controls playsinline preload="none" poster="ejemplos/portada_3d.webp" width="1280" height="720" aria-label="Muestra de animación 3D de un crucero, con voz en español"><source src="ejemplos/muestra_3d.mp4" type="video/mp4"><a href="ejemplos/muestra_3d.mp4">Ver la muestra 3D</a></video>
+    <figcaption>Muestra de animación 3D, 33 segundos con voz. Es un avance de un vídeo largo del canal.</figcaption>
+  </figure>
 </div>
 
 <section>
@@ -32,54 +36,66 @@
   <div class="grid">
     <div class="card"><h3>La física, bien</h3><p>Entiendo lo que explico: electricidad, energía, máquinas y control. No tienes que corregir el guion.</p></div>
     <div class="card"><h3>Datos con fuente</h3><p>Cada cifra del guion está verificada. Tu marca no queda mal delante de un cliente técnico.</p></div>
-    <div class="card"><h3>Rápido</h3><p>De 3 a 7 días desde que apruebas el guion, con subtítulos y versión vertical si la necesitas.</p></div>
+    <div class="card"><h3>Rápido</h3><p>Un vídeo corto en 2D está en unos 3 días desde que apruebas el guion. Uno corto en 3D, en unos 5.</p></div>
   </div>
 </section>
 
-<section>
-  <h2>Ejemplos</h2>
-  <div class="videos">
-    <a href="https://www.youtube.com/@IngenieroInquieto/shorts" target="_blank" rel="noopener"><strong>¿Por qué la Torre de Pisa no se cae?</strong><br><small>Short divulgativo · 2D</small></a>
-    <a href="https://www.youtube.com/@IngenieroInquieto/shorts" target="_blank" rel="noopener"><strong>¿Por qué zumban los transformadores?</strong><br><small>Electricidad · 2D</small></a>
-    <a href="https://www.youtube.com/@IngenieroInquieto/videos" target="_blank" rel="noopener"><strong>Los rompehielos nucleares más grandes</strong><br><small>Documental de 9 min · ES + EN</small></a>
+<section id="ejemplos">
+  <h2>Ejemplos del canal</h2>
+  <div class="videos cortos">
+    <a href="https://www.youtube.com/shorts/SrGVayFqPGQ" target="_blank" rel="noopener"><img src="ejemplos/induccion.webp" alt="" width="480" height="600" loading="lazy"><strong>¿La inducción no reconoce tu sartén?</strong><small>Producto y electricidad · 2D</small></a>
+    <a href="https://www.youtube.com/shorts/2mGQb9w9Rtc" target="_blank" rel="noopener"><img src="ejemplos/diferencial.webp" alt="" width="480" height="600" loading="lazy"><strong>¿Salta la luz cuando llueve?</strong><small>Instalación eléctrica · 2D</small></a>
+    <a href="https://www.youtube.com/shorts/qfe0kJwltG0" target="_blank" rel="noopener"><img src="ejemplos/apagon.webp" alt="" width="480" height="600" loading="lazy"><strong>¿Y si hubiera un apagón mundial?</strong><small>Red eléctrica · 2D</small></a>
+    <a href="https://www.youtube.com/shorts/o__ZSmFp_BE" target="_blank" rel="noopener"><img src="ejemplos/bombeo.webp" alt="" width="480" height="600" loading="lazy"><strong>La batería de agua que guarda energía</strong><small>Central de bombeo · 3D</small></a>
   </div>
+  <div class="videos largos">
+    <a href="https://www.youtube.com/watch?v=1AmykZ-zBSg" target="_blank" rel="noopener"><img src="ejemplos/rompehielos.webp" alt="" width="800" height="450" loading="lazy"><strong>Los rompehielos nucleares más grandes del mundo</strong><small>Vídeo largo · 8:50</small></a>
+    <a href="https://www.youtube.com/watch?v=Dym3-hBTlB0" target="_blank" rel="noopener"><img src="ejemplos/tuneladoras.webp" alt="" width="800" height="450" loading="lazy"><strong>Las tuneladoras más grandes del mundo</strong><small>Vídeo largo · 8:24</small></a>
+  </div>
+  <p class="extras"><a href="https://www.youtube.com/@IngenieroInquieto">Ver todos los vídeos en YouTube</a></p>
 </section>
 
 <section>
-  <h2>Cómo trabajamos</h2>
+  <h2>Cómo trabajo</h2>
   <div class="grid">
-    <div class="card"><div class="n">1</div><h3>Me cuentas el objetivo</h3><p>Producto, público y dónde se verá. Me pasas fichas técnicas o tu web.</p></div>
+    <div class="card"><div class="n">1</div><h3>Me cuentas el objetivo</h3><p>Producto, público y dónde se verá. Me pasas fichas técnicas, tu web o el modelo 3D si lo tienes.</p></div>
     <div class="card"><div class="n">2</div><h3>Apruebas el guion</h3><p>Te envío el guion con las escenas. No animo nada hasta que lo apruebas.</p></div>
-    <div class="card"><div class="n">3</div><h3>Animación y voz</h3><p>Animación 2D con rótulos, cotas y cifras animadas, y voz en off en español o inglés.</p></div>
-    <div class="card"><div class="n">4</div><h3>Entrega y revisiones</h3><p>Recibes el vídeo listo para publicar y las revisiones incluidas en tu paquete.</p></div>
+    <div class="card"><div class="n">3</div><h3>Animación y voz</h3><p>Animación en 3D o 2D con rótulos, cotas y cifras, y voz en off en español o inglés.</p></div>
+    <div class="card"><div class="n">4</div><h3>Entrega y revisiones</h3><p>Recibes el vídeo listo para publicar y las dos revisiones incluidas.</p></div>
   </div>
 </section>
 
-<section>
+<section id="precios">
   <h2>Precios de lanzamiento</h2>
-  <div class="grid">
-    <div class="card"><span class="tag">Básico</span><div class="price">90 €</div><p>Hasta 30 s</p><ul><li>Guion técnico</li><li>Animación 2D y voz</li><li>Subtítulos en español</li><li>1 revisión · 3 días</li></ul></div>
-    <div class="card top"><span class="tag">Estándar · el más pedido</span><div class="price">190 €</div><p>Hasta 60 s</p><ul><li>Guion con datos verificados</li><li>Animación 2D y voz</li><li>Subtítulos ES + EN</li><li>2 revisiones · 5 días</li></ul></div>
-    <div class="card"><span class="tag">Premium</span><div class="price">390 €</div><p>Hasta 120 s</p><ul><li>Todo lo del Estándar</li><li>Versión vertical para redes</li><li>Pista de audio en inglés</li><li>3 revisiones · 7 días</li></ul></div>
+  <div class="grid precios">
+    <div class="card"><h3>Hasta 30 segundos</h3><p>Redes y ferias</p><dl><div><dt>2D, en 3 días</dt><dd>60 €</dd></div><div><dt>3D, en 5 días</dt><dd>120 €</dd></div></dl></div>
+    <div class="card"><h3>Hasta 1 minuto</h3><p>Presentar un producto</p><dl><div><dt>2D, en 5 días</dt><dd>110 €</dd></div><div><dt>3D, en 8 días</dt><dd>220 €</dd></div></dl></div>
+    <div class="card"><h3>Hasta 3 minutos</h3><p>Explicar un proceso</p><dl><div><dt>2D, en 8 días</dt><dd>240 €</dd></div><div><dt>3D, en 14 días</dt><dd>480 €</dd></div></dl></div>
+    <div class="card"><h3>Hasta 10 minutos</h3><p>Formación y divulgación</p><dl><div><dt>2D</dt><dd>650 €</dd></div><div><dt>3D</dt><dd>1.300 €</dd></div></dl><p class="plazo">Plazo según el guion</p></div>
   </div>
-  <p class="extras">Extras: +50 € por cada 30 s más · +40 € por idioma adicional · +60 € entrega urgente en 48 h.</p>
+  <p class="extras">Todos incluyen guion con datos comprobados, voz en español o inglés, subtítulos y dos revisiones. Un segundo idioma, 30 €. El mismo vídeo en horizontal y vertical, 40 € hasta 1 minuto; en los más largos lo calculo en el presupuesto.</p>
+  <p class="extras">Precios sin IVA. Antes de empezar recibes un presupuesto cerrado.</p>
 </section>
 
 <section>
   <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Me conviene 3D o 2D?</summary><p>3D para enseñar una máquina por dentro, un montaje o un espacio. 2D para explicar una idea, un esquema o un dato: cuesta la mitad y se entrega antes. Si dudas, te digo cuál usaría y por qué.</p></details>
+  <details><summary>¿Puedes usar nuestro modelo 3D?</summary><p>Sí, si me lo pasas en STL, OBJ o GLB. Si solo tienes planos o fotos, modelo una versión simplificada para el vídeo.</p></details>
   <details><summary>¿La voz es real o sintética?</summary><p>Sintética, de alta calidad, en español o inglés. Si lo prefieres, puedes poner tu propia locución y la sincronizo.</p></details>
   <details><summary>¿De quién son los derechos del vídeo?</summary><p>Tuyos una vez pagado. Solo lo uso como ejemplo de trabajo si me lo permites.</p></details>
   <details><summary>¿Hacéis cálculos o proyectos técnicos?</summary><p>No. Los vídeos son divulgativos y comerciales; no sustituyen un proyecto firmado por un técnico competente.</p></details>
-  <details><summary>¿Y si el vídeo no me convence?</summary><p>Antes de animar apruebas el guion, y después tienes las revisiones de tu paquete. No se empieza a animar sin tu visto bueno.</p></details>
+  <details><summary>¿Y si el vídeo no me convence?</summary><p>Antes de animar apruebas el guion, y después tienes dos revisiones. No se empieza a animar sin tu visto bueno.</p></details>
 </section>
 
 <section id="contacto">
   <h2>Cuéntame tu proyecto</h2>
   <p class="invita">Escríbeme qué quieres explicar, para quién y en qué plazo. Te respondo en menos de 24 h con una propuesta y un primer esbozo del guion.</p>
-  <div class="cta"><a class="btn" href="mailto:ingenieroinquieto@gmail.com?subject=Presupuesto%20v%C3%ADdeo%20t%C3%A9cnico">Escribir un email</a></div>
+  <div class="cta"><a class="btn" href="mailto:ingenieroinquieto@gmail.com?subject=Presupuesto%20v%C3%ADdeo%20t%C3%A9cnico&amp;body=Qu%C3%A9%20quiero%20explicar%3A%0D%0A%0D%0APara%20qui%C3%A9n%20es%3A%0D%0A%0D%0ADuraci%C3%B3n%20y%20estilo%20%283D%20o%202D%29%3A%0D%0A%0D%0APlazo%3A%0D%0A%0D%0AMi%20web%20o%20empresa%3A%0D%0A">Abrir en mi correo</a><a class="btn ghost" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ingenieroinquieto@gmail.com&amp;su=Presupuesto%20v%C3%ADdeo%20t%C3%A9cnico&amp;body=Qu%C3%A9%20quiero%20explicar%3A%0D%0A%0D%0APara%20qui%C3%A9n%20es%3A%0D%0A%0D%0ADuraci%C3%B3n%20y%20estilo%20%283D%20o%202D%29%3A%0D%0A%0D%0APlazo%3A%0D%0A%0D%0AMi%20web%20o%20empresa%3A%0D%0A" target="_blank" rel="noopener">Abrir en Gmail web</a><button class="btn ghost" id="copiar" type="button" hidden>Copiar dirección</button></div>
+  <p class="invita">O escribe directamente a <a id="direccion" href="mailto:ingenieroinquieto@gmail.com">ingenieroinquieto@gmail.com</a> <span id="aviso" role="status"></span></p>
 </section>
 
-<footer>© 2026 Inquieto Studio · Vídeos técnicos animados · Divulgación: <a href="https://www.youtube.com/@IngenieroInquieto" target="_blank" rel="noopener">@IngenieroInquieto</a></footer>
+<footer>© 2026 Inquieto Studio · Vídeos técnicos en 3D y 2D · Divulgación: <a href="https://www.youtube.com/@IngenieroInquieto" target="_blank" rel="noopener">@IngenieroInquieto</a></footer>
 </div>
+<script src="../contacto.js?v=4"></script>
 </body>
 </html>

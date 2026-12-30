@@ -80,7 +80,7 @@ p{margin:0;max-width:62ch}
 .panel h2{width:100%;max-width:1240px;margin:0 auto}
 .filas a{position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;align-items:center;gap:8px 32px;padding:14px 0;border-top:2px solid #fff;text-decoration:none;isolation:isolate;transition:color .3s,border-color .5s,padding .45s var(--sale)}
 .filas a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--naranja);transform:scaleY(0);transform-origin:50% 100%;transition:transform .45s var(--sale)}
-.filas strong{font:700 clamp(44px,min(9vw,15vh),124px)/1 var(--rotulo)}
+.filas strong{font:700 clamp(44px,min(8vw,12vh),108px)/1 var(--rotulo)}
 .filas span{font-weight:600;overflow-wrap:anywhere}
 .flecha{width:clamp(32px,5vw,64px);transition:transform .45s var(--sale)}
 .filas a:focus-visible{outline-color:#fff;outline-offset:-6px}
@@ -124,6 +124,7 @@ p{margin:0;max-width:62ch}
   .viva:not(.abierta) .filas a{border-color:transparent}
   .viva .filas a:nth-child(2)>*{transition-delay:.08s}
   .viva .filas a:nth-child(3)>*{transition-delay:.16s}
+  .viva .filas a:nth-child(4)>*{transition-delay:.24s}
 
   @supports(animation-timeline:view()){
     .sube{animation:sube linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
@@ -139,3 +140,18 @@ p{margin:0;max-width:62ch}
   .viva .portada p{margin-top:12px}
   .viva .portada .botones{margin-top:20px;gap:10px}
 }
+
+/* Contacto */
+button.boton{font:inherit;font-weight:700;cursor:pointer}
+[hidden]{display:none!important}
+.direccion{display:inline-block;padding:8px 0;font:700 clamp(23px,2.6vw,34px)/1.15 var(--rotulo);overflow-wrap:anywhere;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--naranja)}
+.direccion:hover{color:var(--naranja)}
+.dos .aviso{min-height:1.55em;margin-top:12px;font-weight:600}
+.carta label{display:block;margin:0 0 6px;font-weight:600}
+.carta select,.carta textarea{display:block;width:100%;min-height:48px;margin-bottom:20px;padding:11px 14px;font:inherit;color:var(--tinta);background:#fff;border:2px solid #fff;border-radius:6px}
+.carta textarea{resize:vertical}
+.carta .botones{margin-top:0}
+.dos .ayuda{color:#c9d0d7;font-size:16px}
+.pie nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.pie nav a{display:inline-flex;align-items:center;min-height:44px}
+.pie div{align-items:center}

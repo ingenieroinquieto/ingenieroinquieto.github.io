@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://ingenieroinquieto.github.io/">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icono_app_180.png">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=3">
 </head>
 <body>
 <div class="escena"><div class="fija">
@@ -40,7 +40,7 @@
   </svg>
   <div class="barra">
     <a class="marca" href="./"><img src="img/logotipo_negro.svg" alt="Ingeniero Inquieto"></a>
-    <nav aria-label="Principal"><a href="#redes">Redes</a><a href="#publicaciones">Publicaciones</a><a href="studio/">Studio</a></nav>
+    <nav aria-label="Principal"><a href="#redes">Redes</a><a href="#publicaciones">Publicaciones</a><a href="studio/">Studio</a><a href="#contacto">Contacto</a></nav>
   </div>
   <div>
     <h1><span><i>Ingeniero</i></span> <span><i>Inquieto</i></span></h1>
@@ -56,7 +56,8 @@
   <div class="filas">
     <a href="https://www.youtube.com/@IngenieroInquieto"><strong>YouTube</strong><span>@IngenieroInquieto<br>Shorts y vídeos largos</span><svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L32 8M12 8H32V28" fill="none" stroke="currentColor" stroke-width="5"/></svg></a>
     <a href="https://www.tiktok.com/@ingenieroinquieto4"><strong>TikTok</strong><span>@ingenieroinquieto4<br>Vídeos cortos</span><svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L32 8M12 8H32V28" fill="none" stroke="currentColor" stroke-width="5"/></svg></a>
-    <a href="mailto:ingenieroinquieto@gmail.com"><strong>Correo</strong><span>ingenieroinquieto<wbr>@gmail.com</span><svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L32 8M12 8H32V28" fill="none" stroke="currentColor" stroke-width="5"/></svg></a>
+    <a href="https://www.instagram.com/ingenieroinquieto/"><strong>Instagram</strong><span>@ingenieroinquieto<br>Reels y fotos</span><svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L32 8M12 8H32V28" fill="none" stroke="currentColor" stroke-width="5"/></svg></a>
+    <a href="https://www.facebook.com/ingenieroinquieto"><strong>Facebook</strong><span>Ingeniero Inquieto<br>Reels y publicaciones</span><svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L32 8M12 8H32V28" fill="none" stroke="currentColor" stroke-width="5"/></svg></a>
   </div>
 </section>
 </div></div>
@@ -73,12 +74,40 @@
 
 <section class="banda"><div class="caja dos alto">
   <div class="sube"><h2>Quién hay detrás</h2><p>Un estudiante de ingeniería eléctrica y electrónica industrial. Me gusta entender cómo funcionan las cosas y contarlo sin inventarme los números.</p></div>
-  <div class="sube"><h2>¿Tienes una empresa?</h2><p>En Inquieto Studio hago vídeos animados que explican productos, procesos e instalaciones técnicas.</p><div class="botones"><a class="boton negro" href="studio/">Ver Inquieto Studio</a></div></div>
+  <div class="sube"><h2>¿Tienes una empresa?</h2><p>En Inquieto Studio hago vídeos animados en 3D y 2D que explican productos, procesos e instalaciones técnicas.</p><div class="botones"><a class="boton negro" href="studio/">Ver Inquieto Studio</a></div></div>
+</div></section>
+<section class="banda oscura" id="contacto" aria-labelledby="tc"><div class="caja dos alto">
+  <div>
+    <h2 id="tc">Escríbeme</h2>
+    <p>Dudas sobre un vídeo, temas que te gustaría ver, erratas del libro o un encargo.</p>
+    <p><a class="direccion" id="direccion" href="mailto:ingenieroinquieto@gmail.com">ingenieroinquieto<wbr>@gmail.com</a></p>
+    <div class="botones"><button class="boton hueco" id="copiar" type="button" hidden>Copiar dirección</button></div>
+    <p class="aviso" id="aviso" role="status"></p>
+  </div>
+  <div class="carta">
+    <label for="motivo">Motivo</label>
+    <select id="motivo">
+      <option>Duda sobre un vídeo</option>
+      <option>Propuesta de tema</option>
+      <option data-motivo="libro">Libro de dibujo industrial</option>
+      <option data-motivo="empresa">Vídeo para mi empresa</option>
+      <option>Colaboración</option>
+      <option>Otro asunto</option>
+    </select>
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" rows="6" maxlength="1000"></textarea>
+    <div class="botones"><a class="boton" id="correo-app" href="mailto:ingenieroinquieto@gmail.com">Abrir en mi correo</a><a class="boton hueco" id="correo-gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ingenieroinquieto@gmail.com" target="_blank" rel="noopener">Abrir en Gmail web</a></div>
+    <p class="ayuda">Se abre el correo ya escrito y lo envías tú desde tu cuenta. Esta web no guarda nada.</p>
+  </div>
 </div></section>
 </main>
 
-<footer class="pie"><div><span>Ingeniero Inquieto</span><span>Esta web no usa cookies.</span></div></footer>
-<script src="conjunto.js?v=2"></script>
-<script src="portada.js?v=2"></script>
+<footer class="pie"><div>
+  <nav aria-label="Pie"><a href="https://www.youtube.com/@IngenieroInquieto">YouTube</a><a href="https://www.tiktok.com/@ingenieroinquieto4">TikTok</a><a href="https://www.instagram.com/ingenieroinquieto/">Instagram</a><a href="https://www.facebook.com/ingenieroinquieto">Facebook</a><a href="#contacto">Contacto</a></nav>
+  <span>Ingeniero Inquieto. Esta web no usa cookies.</span>
+</div></footer>
+<script src="conjunto.js?v=3"></script>
+<script src="portada.js?v=3"></script>
+<script src="contacto.js?v=4"></script>
 </body>
 </html>

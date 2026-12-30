@@ -46,3 +46,28 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
     @keyframes sube{from{opacity:0;transform:translateY(50px)}}
   }
 }
+
+button.btn{font:inherit;font-weight:700;cursor:pointer}
+[hidden]{display:none!important}
+#contacto .cta{margin:20px 0}
+#aviso{font-weight:700;color:var(--ink)}
+
+/* Muestra, ejemplos y precios */
+.muestra{margin:36px 0 0}
+.muestra video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#0f1215}
+.muestra figcaption{margin-top:10px;color:var(--muted)}
+.videos.cortos{grid-template-columns:repeat(4,minmax(0,1fr))}
+.videos.largos{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.videos a{overflow:hidden;padding:0 0 16px}
+.videos img{display:block;width:100%;height:auto;margin-bottom:14px}
+.videos strong,.videos small{display:block;margin:0 16px}
+.videos small{margin-top:4px;font-size:.95rem}
+.videos a:hover strong{text-decoration:underline;text-underline-offset:3px}
+.precios{grid-template-columns:repeat(4,minmax(0,1fr))}
+.precios dl{margin:16px 0 0}
+.precios dl div{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;border-top:1px solid var(--line)}
+.precios dd{margin:0;font-size:1.7rem;font-weight:800;font-variant-numeric:tabular-nums}
+.card .plazo{font-size:.95rem}
+#ejemplos,#precios,#contacto{scroll-margin-top:12px}
+@media(max-width:900px){.precios,.videos.cortos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.precios,.videos.largos{grid-template-columns:minmax(0,1fr)}.videos.cortos{gap:12px}.videos strong,.videos small{margin-inline:12px}}

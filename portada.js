@@ -33,7 +33,8 @@
     if (viva) { escena.append(ancla); pinta(); } else { panel.prepend(ancla); panel.style.clipPath = ''; portada.style.removeProperty('--p'); }
   };
   ajusta();
-  if (location.hash === '#redes') ancla.scrollIntoView();
+  // La escena cambia la altura de la página: se recoloca el destino del enlace
+  if (/^#[a-z]+$/.test(location.hash)) document.querySelector(location.hash)?.scrollIntoView({ behavior: 'instant' });
   addEventListener('scroll', () => requestAnimationFrame(pinta), { passive: true });
   addEventListener('resize', ajusta);
   quieto.addEventListener('change', ajusta);
