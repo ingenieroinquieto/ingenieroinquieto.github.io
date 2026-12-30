@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Conjuntos y despieces</title>
+<meta name="description" content="Doce conjuntos mecánicos en 3D: gíralos, córtalos y dibuja cada pieza paso a paso.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="h45" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><path d="M0,0V3" stroke="#33393d" stroke-width=".32"/></pattern><pattern id="h-45" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(-45)"><path d="M0,0V3" stroke="#33393d" stroke-width=".32"/></pattern><pattern id="h45n" patternUnits="userSpaceOnUse" width="13" height="13" patternTransform="rotate(45)"><rect width="13" height="13" fill="#ffb066" fill-opacity=".55"/><path d="M0,0V13" stroke="#17191b" stroke-width="1.6"/></pattern><pattern id="kn" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><path d="M0,0V3M0,0H3" stroke="#33393d" stroke-width=".3"/></pattern></defs></svg>
+<header id="barra"><a href="#" class="logo">Conjuntos y despieces</a><nav id="miga" aria-label="Estás en"></nav><a id="sigue" hidden></a></header>
+<main id="app"><section class="hero"><div class="tx"><h1>Del conjunto al despiece, paso a paso</h1><p>Conjuntos de clase, de prácticas y de examen. Parte del enunciado, mira cada pieza en 3D y dibújala trazo a trazo.</p></div></section></main>
+<footer class="credito"><a href="../">Volver a Ingeniero Inquieto</a><span>Prohibida su copia o distribución</span></footer>
+<div id="marca" aria-hidden="true"></div>
+<div id="escena"><div id="mk"><svg aria-hidden="true"></svg></div><div id="carga" role="status"></div></div>
+<script src="three.js"></script><script src="meshopt.js"></script><script src="datos.js"></script><script src="visor.js"></script><script src="app.js"></script>
+</body></html>
