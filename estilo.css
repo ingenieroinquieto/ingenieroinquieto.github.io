@@ -155,3 +155,20 @@ button.boton{font:inherit;font-weight:700;cursor:pointer}
 .pie nav{display:flex;flex-wrap:wrap;gap:0 24px}
 .pie nav a{display:inline-flex;align-items:center;min-height:44px}
 .pie div{align-items:center}
+
+/* Libros de problemas */
+.obras{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:48px 28px}
+.obra{display:flex;flex-direction:column;scroll-margin-top:20px}
+.obra h2,.obra h3{font:700 24px/1.15 var(--rotulo);margin-top:20px}
+.obra p{color:var(--gris);font-size:16px;margin-top:6px}
+.obra .cifras{color:var(--tinta);font-weight:600}
+.obra .botones{margin-top:auto;padding-top:16px;gap:10px}
+.obra .boton{flex:1 1 auto;padding-inline:14px}
+.obra .boton.linea{background:transparent}
+.obra .boton.linea:hover{background:var(--tinta)}
+.tapa img,.tapas img{width:100%;height:auto;border-radius:3px;box-shadow:0 10px 26px rgb(20 22 26/.24);transition:transform .45s var(--sale)}
+.tapa:hover img,.tapas a:hover img{transform:translateY(-8px)}
+.tapas{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:20px;margin-top:clamp(28px,4vw,48px)}
+.credito{margin-top:36px;font-weight:600}
+@media(max-width:900px){.tapas{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:10px max(5vw,16px) 34px;margin-inline:calc(-1*max(5vw,16px))}.tapas a{flex:0 0 170px;scroll-snap-align:center}}
+@media(prefers-reduced-motion:reduce){.tapa img,.tapas img{transition:none}}
