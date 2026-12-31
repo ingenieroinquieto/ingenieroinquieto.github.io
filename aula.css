@@ -280,4 +280,5 @@ sub{font-size:.75em;line-height:0}
 .tapa:hover img,.tapas a:hover img{transform:translateY(-10px)}
 .tapas{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:20px}
 .credito{margin-top:44px;font-weight:700}
+.estante+.estante{margin-top:clamp(56px,7vw,100px)}
 @media(max-width:900px){.tapas{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:10px max(5vw,18px) 38px;margin-inline:calc(-1*max(5vw,18px))}.tapas a{flex:0 0 180px;scroll-snap-align:center}}
