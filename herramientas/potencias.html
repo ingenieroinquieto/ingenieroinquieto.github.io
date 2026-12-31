@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triángulo de potencias: herramienta interactiva · Ingeniero Inquieto</title>
+<meta name="description" content="Compensa la reactiva y mira cuánta corriente te ahorras.">
+<link rel="canonical" href="https://ingenieroinquieto.github.io/herramientas/potencias.html">
+<meta property="og:title" content="Triángulo de potencias: herramienta interactiva · Ingeniero Inquieto">
+<meta property="og:description" content="Compensa la reactiva y mira cuánta corriente te ahorras.">
+<meta property="og:image" content="https://ingenieroinquieto.github.io/img/compartir.jpg">
+<meta property="og:url" content="https://ingenieroinquieto.github.io/herramientas/potencias.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/icono_app_180.png">
+<link rel="preload" href="../fuentes/titulo800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../aula.css?v=d4d4ee6a">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs><symbol id="t-bobina" viewBox="0 0 100 100"><path class="lg" stroke-width="9" stroke-linecap="round" d="M0 62H12A9.500 16 0 0 1 31 62A9.500 16 0 0 1 50 62A9.500 16 0 0 1 69 62A9.500 16 0 0 1 88 62H100"/><path class="h" d="M12 74H88V82H12Z"/></symbol><symbol id="t-engrane" viewBox="0 0 100 100"><g class="rueda"><circle class="lg" cx="0" cy="100" r="66" stroke-width="26"/><circle class="lg" cx="0" cy="100" r="84" stroke-width="16" stroke-dasharray="22 21.98"/><circle class="h" cx="0" cy="100" r="30"/></g></symbol><symbol id="t-escalon" viewBox="0 0 100 100"><path class="lh" stroke-width="5" stroke-dasharray="9 7" d="M0 36H100"/><path class="lg" stroke-width="9" stroke-linejoin="round" d="M4 92C18 92 20 10 34 12C46 14 44 52 56 50C66 49 66 32 76 34C84 36 86 38 100 36"/></symbol><symbol id="t-nivel" viewBox="0 0 100 100"><path class="h" d="M0 44H70V100H0Z"/><path class="g" d="M70 14H84V100H70ZM26 38L16 22H36Z"/><path class="lf" stroke-width="5" d="M8 60H34M8 74H50M8 88H62"/></symbol></defs></svg>
+<header class="top"><div>
+  <a class="marca" href="../"><img src="../img/logotipo_negro.svg" alt="Ingeniero Inquieto, inicio" width="143" height="46"></a>
+  <button class="hambur" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+  <nav class="menu" id="menu" aria-label="Principal"><a href="../asignaturas/">Asignaturas</a><a href="../herramientas/">Herramientas</a><a href="../libros/">Libros</a><a href="../#canal">Canal</a><a href="../studio/">Studio</a><a class="fuerte" href="../#contacto">Escríbeme</a></nav>
+</div></header>
+<main>
+<section class="banda mesa"><div class="caja">
+<a class="volver" href="../asignaturas/electrotecnia.html">Electrotecnia</a><div class="cab"><h1>Triángulo de potencias</h1><p>Compensa la reactiva y mira cuánta corriente te ahorras.</p></div><div class="taller k-electrotecnia" data-taller="potencias"><div class="mandos"><div class="control"><label for="x-P">Potencia activa</label><span class="num"><input type="number" data-n="P" aria-label="Potencia activa, valor" min="1" max="500" step="1" value="100">kW</span><input type="range" id="x-P" data-v="P" min="1" max="500" step="1" value="100"></div><div class="control"><label for="x-c1">cos φ actual</label><span class="num"><input type="number" data-n="c1" aria-label="cos φ actual, valor" min="0.4" max="0.99" step="0.01" value="0.7"></span><input type="range" id="x-c1" data-v="c1" min="0.4" max="0.99" step="0.01" value="0.7"></div><div class="control"><label for="x-c2">cos φ que quieres</label><span class="num"><input type="number" data-n="c2" aria-label="cos φ que quieres, valor" min="0.4" max="1" step="0.01" value="0.95"></span><input type="range" id="x-c2" data-v="c2" min="0.4" max="1" step="0.01" value="0.95"></div><div class="control"><label for="x-U">Tensión de línea</label><span class="num"><input type="number" data-n="U" aria-label="Tensión de línea, valor" min="230" max="690" step="10" value="400">V</span><input type="range" id="x-U" data-v="U" min="230" max="690" step="10" value="400"></div><div class="control"><label for="x-f">Frecuencia</label><select id="x-f" data-v="f"><option value="50" selected>50 Hz</option><option value="60">60 Hz</option></select></div></div><div class="vista"><svg viewBox="0 0 720 480" role="img" aria-label="Triángulo de potencias"></svg><p class="avisoh" role="status"></p><dl class="datos"><div><dt>Batería necesaria</dt><dd data-r="Qc">—</dd></div><div><dt>Condensador por fase, en triángulo</dt><dd data-r="C">—</dd></div><div><dt>Corriente antes</dt><dd data-r="I1">—</dd></div><div><dt>Corriente después</dt><dd data-r="I2">—</dd></div></dl></div></div></div></section>
+<section class="banda suave"><div class="caja dos"><div><h2>Haz la prueba</h2><p>Sube el objetivo de 0,95 a 1. La batería crece mucho y la corriente apenas baja.</p><p>Pon 0,5 de partida. La línea lleva el doble de corriente de la necesaria.</p></div><div><h2>Cómo se calcula</h2><div class="regla sin"><h3>Potencia de la batería</h3><math display="block"><mrow><msub><mi>Q</mi><mtext>c</mtext></msub><mo>=</mo><mi>P</mi><mo>(</mo><mi>tan</mi><msub><mi>φ</mi><mtext>1</mtext></msub><mo>−</mo><mi>tan</mi><msub><mi>φ</mi><mtext>2</mtext></msub><mo>)</mo></mrow></math><p>La potencia activa no cambia: solo se acorta el cateto vertical.</p></div><div class="regla sin"><h3>Capacidad por fase en triángulo</h3><math display="block"><mrow><mi>C</mi><mo>=</mo><mfrac><msub><mi>Q</mi><mtext>c</mtext></msub><mrow><mn>3</mn><mi>ω</mi><msup><mi>U</mi><mn>2</mn></msup></mrow></mfrac></mrow></math><p>En triángulo cada condensador ve la tensión de línea. En estrella haría falta el triple de capacidad.</p></div></div></div></section>
+<section class="banda"><div class="caja"><div class="cab"><h2>Sigue probando</h2></div><div class="utiles cuatro"><a class="util k-electrotecnia" href="../herramientas/resistencia-color.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-bobina"/></svg></span><span class="tx"><strong class="h3">Código de colores</strong><span class="p">Elige las bandas y lee el valor de la resistencia.</span></span></a><a class="util k-mecanismos" href="../herramientas/engranajes.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-engrane"/></svg></span><span class="tx"><strong class="h3">Engranajes</strong><span class="p">Cambia los dientes y mira cómo giran, con qué par y a qué distancia.</span></span></a><a class="util k-fluidos" href="../herramientas/compuerta.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-nivel"/></svg></span><span class="tx"><strong class="h3">Compuerta sumergida</strong><span class="p">Fuerza del agua y centro de presiones, vertical o inclinada.</span></span></a><a class="util k-control" href="../herramientas/orden2.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-escalon"/></svg></span><span class="tx"><strong class="h3">Respuesta de segundo orden</strong><span class="p">Mueve el amortiguamiento y ve el sobreimpulso y los polos.</span></span></a></div></div></section>
+</main>
+<footer class="pie"><div>
+  <nav aria-label="Pie"><a href="https://www.youtube.com/@IngenieroInquieto">YouTube</a><a href="https://www.tiktok.com/@ingenieroinquieto4">TikTok</a><a href="https://www.instagram.com/ingenieroinquieto/">Instagram</a><a href="https://www.facebook.com/ingenieroinquieto">Facebook</a><a href="../#contacto">Contacto</a></nav>
+  <span>Ingeniero Inquieto. Esta web no usa cookies.</span>
+</div></footer>
+<script src="../aula.js?v=d4d4ee6a"></script>
+<script src="../herramientas/base.js?v=d4d4ee6a"></script>
+<script src="../herramientas/calculos.js?v=d4d4ee6a"></script>
+<script src="../herramientas/dibujos.js?v=d4d4ee6a"></script>
+</body>
+</html>

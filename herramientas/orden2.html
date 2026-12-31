@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Respuesta de segundo orden: herramienta interactiva · Ingeniero Inquieto</title>
+<meta name="description" content="Mueve el amortiguamiento y ve el sobreimpulso y los polos.">
+<link rel="canonical" href="https://ingenieroinquieto.github.io/herramientas/orden2.html">
+<meta property="og:title" content="Respuesta de segundo orden: herramienta interactiva · Ingeniero Inquieto">
+<meta property="og:description" content="Mueve el amortiguamiento y ve el sobreimpulso y los polos.">
+<meta property="og:image" content="https://ingenieroinquieto.github.io/img/compartir.jpg">
+<meta property="og:url" content="https://ingenieroinquieto.github.io/herramientas/orden2.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/icono_app_180.png">
+<link rel="preload" href="../fuentes/titulo800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../aula.css?v=d4d4ee6a">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs><symbol id="t-diana" viewBox="0 0 100 100"><circle class="g" cx="50" cy="50" r="42"/><circle class="f" cx="50" cy="50" r="28"/><circle class="h" cx="50" cy="50" r="14"/></symbol><symbol id="t-triangulo" viewBox="0 0 100 100"><path class="h" d="M10 88H90V18Z"/><path class="lg" stroke-width="8" stroke-linejoin="round" d="M10 88H90V18Z"/></symbol><symbol id="t-tubo" viewBox="0 0 100 100"><path class="h" d="M0 26H100V74H0Z"/><path class="g" d="M0 14H100V26H0ZM0 74H100V86H0Z"/><path class="g" d="M30 26C92 40 92 60 30 74Z"/></symbol><symbol id="t-viga" viewBox="0 0 100 100"><path class="h" d="M0 38H100V52H0Z"/><path class="g" d="M20 52L34 82H6ZM80 52L94 82H66ZM45 4H55V22H64L50 38L36 22H45Z"/><path class="g" d="M0 82H100V88H0Z"/></symbol></defs></svg>
+<header class="top"><div>
+  <a class="marca" href="../"><img src="../img/logotipo_negro.svg" alt="Ingeniero Inquieto, inicio" width="143" height="46"></a>
+  <button class="hambur" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+  <nav class="menu" id="menu" aria-label="Principal"><a href="../asignaturas/">Asignaturas</a><a href="../herramientas/">Herramientas</a><a href="../libros/">Libros</a><a href="../#canal">Canal</a><a href="../studio/">Studio</a><a class="fuerte" href="../#contacto">Escríbeme</a></nav>
+</div></header>
+<main>
+<section class="banda mesa"><div class="caja">
+<a class="volver" href="../asignaturas/control.html">Regulación automática</a><div class="cab"><h1>Respuesta de segundo orden</h1><p>Mueve el amortiguamiento y ve el sobreimpulso y los polos.</p></div><div class="taller k-control" data-taller="orden2"><div class="mandos"><div class="control"><label for="x-z">Amortiguamiento ζ</label><span class="num"><input type="number" data-n="z" aria-label="Amortiguamiento ζ, valor" min="0" max="2" step="0.01" value="0.35"></span><input type="range" id="x-z" data-v="z" min="0" max="2" step="0.01" value="0.35"></div><div class="control"><label for="x-wn">Frecuencia natural ω<sub>n</sub></label><span class="num"><input type="number" data-n="wn" aria-label="Frecuencia natural ωn, valor" min="0.2" max="20" step="0.1" value="3">rad/s</span><input type="range" id="x-wn" data-v="wn" min="0.2" max="20" step="0.1" value="3"></div></div><div class="vista"><svg viewBox="0 0 720 480" role="img" aria-label="Respuesta de segundo orden"></svg><p class="avisoh" role="status"></p><dl class="datos"><div><dt>Sobreimpulso</dt><dd data-r="Mp">—</dd></div><div><dt>Tiempo de pico</dt><dd data-r="tp">—</dd></div><div><dt>Establecimiento al 2 %</dt><dd data-r="ts">—</dd></div><div><dt>Frecuencia amortiguada</dt><dd data-r="wd">—</dd></div></dl></div></div></div></section>
+<section class="banda suave"><div class="caja dos"><div><h2>Haz la prueba</h2><p>Deja ζ en 0,35 y mueve ω<sub>n</sub>. La curva se estira o se encoge, pero el pico no cambia de altura.</p><p>Busca el ζ que da un 5 % de sobreimpulso. Está cerca de 0,69.</p></div><div><h2>Cómo se calcula</h2><div class="regla sin"><h3>Función de transferencia</h3><math display="block"><mrow><mi>G</mi><mo>(</mo><mi>s</mi><mo>)</mo><mo>=</mo><mfrac><msup><msub><mi>ω</mi><mtext>n</mtext></msub><mn>2</mn></msup><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>ζ</mi><msub><mi>ω</mi><mtext>n</mtext></msub><mi>s</mi><mo>+</mo><msup><msub><mi>ω</mi><mtext>n</mtext></msub><mn>2</mn></msup></mrow></mfrac></mrow></math><p>Ganancia uno y sin ceros. Con un cero, las fórmulas del sobreimpulso ya no valen.</p></div><div class="regla sin"><h3>Sobreimpulso</h3><math display="block"><mrow><msub><mi>M</mi><mtext>p</mtext></msub><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>π</mi><mi>ζ</mi><mo>/</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ζ</mi><mn>2</mn></msup></mrow></msqrt></mrow></msup></mrow></math><p>Solo depende de ζ. Cambiar ω<sub>n</sub> acelera la respuesta, pero no la hace pasarse más.</p></div></div></div></section>
+<section class="banda"><div class="caja"><div class="cab"><h2>Sigue probando</h2></div><div class="utiles cuatro"><a class="util k-maquinas" href="../herramientas/motor.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-diana"/></svg></span><span class="tx"><strong class="h3">Motor trifásico</strong><span class="p">Campo giratorio, deslizamiento, par y corriente.</span></span></a><a class="util k-resistencia" href="../herramientas/viga.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-viga"/></svg></span><span class="tx"><strong class="h3">Viga biapoyada</strong><span class="p">Reacciones, cortante y momento flector al instante.</span></span></a><a class="util k-fluidos" href="../herramientas/tuberia.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-tubo"/></svg></span><span class="tx"><strong class="h3">Flujo en una tubería</strong><span class="p">Reynolds, perfil de velocidad y pérdida de carga.</span></span></a><a class="util k-electrotecnia" href="../herramientas/potencias.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-triangulo"/></svg></span><span class="tx"><strong class="h3">Triángulo de potencias</strong><span class="p">Compensa la reactiva y mira cuánta corriente te ahorras.</span></span></a></div></div></section>
+</main>
+<footer class="pie"><div>
+  <nav aria-label="Pie"><a href="https://www.youtube.com/@IngenieroInquieto">YouTube</a><a href="https://www.tiktok.com/@ingenieroinquieto4">TikTok</a><a href="https://www.instagram.com/ingenieroinquieto/">Instagram</a><a href="https://www.facebook.com/ingenieroinquieto">Facebook</a><a href="../#contacto">Contacto</a></nav>
+  <span>Ingeniero Inquieto. Esta web no usa cookies.</span>
+</div></footer>
+<script src="../aula.js?v=d4d4ee6a"></script>
+<script src="../herramientas/base.js?v=d4d4ee6a"></script>
+<script src="../herramientas/calculos.js?v=d4d4ee6a"></script>
+<script src="../herramientas/dibujos.js?v=d4d4ee6a"></script>
+</body>
+</html>

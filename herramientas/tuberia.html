@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flujo en una tubería: herramienta interactiva · Ingeniero Inquieto</title>
+<meta name="description" content="Reynolds, perfil de velocidad y pérdida de carga.">
+<link rel="canonical" href="https://ingenieroinquieto.github.io/herramientas/tuberia.html">
+<meta property="og:title" content="Flujo en una tubería: herramienta interactiva · Ingeniero Inquieto">
+<meta property="og:description" content="Reynolds, perfil de velocidad y pérdida de carga.">
+<meta property="og:image" content="https://ingenieroinquieto.github.io/img/compartir.jpg">
+<meta property="og:url" content="https://ingenieroinquieto.github.io/herramientas/tuberia.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/icono_app_180.png">
+<link rel="preload" href="../fuentes/titulo800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../aula.css?v=d4d4ee6a">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs><symbol id="t-bobina" viewBox="0 0 100 100"><path class="lg" stroke-width="9" stroke-linecap="round" d="M0 62H12A9.500 16 0 0 1 31 62A9.500 16 0 0 1 50 62A9.500 16 0 0 1 69 62A9.500 16 0 0 1 88 62H100"/><path class="h" d="M12 74H88V82H12Z"/></symbol><symbol id="t-engrane" viewBox="0 0 100 100"><g class="rueda"><circle class="lg" cx="0" cy="100" r="66" stroke-width="26"/><circle class="lg" cx="0" cy="100" r="84" stroke-width="16" stroke-dasharray="22 21.98"/><circle class="h" cx="0" cy="100" r="30"/></g></symbol><symbol id="t-nivel" viewBox="0 0 100 100"><path class="h" d="M0 44H70V100H0Z"/><path class="g" d="M70 14H84V100H70ZM26 38L16 22H36Z"/><path class="lf" stroke-width="5" d="M8 60H34M8 74H50M8 88H62"/></symbol><symbol id="t-triangulo" viewBox="0 0 100 100"><path class="h" d="M10 88H90V18Z"/><path class="lg" stroke-width="8" stroke-linejoin="round" d="M10 88H90V18Z"/></symbol></defs></svg>
+<header class="top"><div>
+  <a class="marca" href="../"><img src="../img/logotipo_negro.svg" alt="Ingeniero Inquieto, inicio" width="143" height="46"></a>
+  <button class="hambur" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+  <nav class="menu" id="menu" aria-label="Principal"><a href="../asignaturas/">Asignaturas</a><a href="../herramientas/">Herramientas</a><a href="../libros/">Libros</a><a href="../#canal">Canal</a><a href="../studio/">Studio</a><a class="fuerte" href="../#contacto">Escríbeme</a></nav>
+</div></header>
+<main>
+<section class="banda mesa"><div class="caja">
+<a class="volver" href="../asignaturas/fluidos.html">Mecánica de fluidos</a><div class="cab"><h1>Flujo en una tubería</h1><p>Reynolds, perfil de velocidad y pérdida de carga.</p></div><div class="taller k-fluidos" data-taller="tuberia"><div class="mandos"><div class="control"><label for="x-fluido">Fluido</label><select id="x-fluido" data-v="fluido"><option value="agua" selected>Agua a 20 °C</option><option value="aceite">Aceite ligero</option><option value="aire">Aire a 20 °C</option></select></div><div class="control"><label for="x-D">Diámetro interior</label><span class="num"><input type="number" data-n="D" aria-label="Diámetro interior, valor" min="5" max="500" step="1" value="50">mm</span><input type="range" id="x-D" data-v="D" min="5" max="500" step="1" value="50"></div><div class="control"><label for="x-V">Velocidad media</label><span class="num"><input type="number" data-n="V" aria-label="Velocidad media, valor" min="0.01" max="5" step="0.01" value="1">m/s</span><input type="range" id="x-V" data-v="V" min="0.01" max="5" step="0.01" value="1"></div><div class="control"><label for="x-L">Longitud</label><span class="num"><input type="number" data-n="L" aria-label="Longitud, valor" min="1" max="500" step="1" value="50">m</span><input type="range" id="x-L" data-v="L" min="1" max="500" step="1" value="50"></div><div class="control"><label for="x-eps">Rugosidad</label><span class="num"><input type="number" data-n="eps" aria-label="Rugosidad, valor" min="0" max="1" step="0.005" value="0.045">mm</span><input type="range" id="x-eps" data-v="eps" min="0" max="1" step="0.005" value="0.045"></div><button class="pausa" type="button" hidden>Pausar</button></div><div class="vista"><svg viewBox="0 0 720 480" role="img" aria-label="Flujo en una tubería"></svg><p class="avisoh" role="status"></p><dl class="datos"><div><dt>Número de Reynolds</dt><dd data-r="Re">—</dd></div><div><dt>Factor de fricción</dt><dd data-r="f">—</dd></div><div><dt>Pérdida de carga</dt><dd data-r="hf">—</dd></div><div><dt>Caída de presión</dt><dd data-r="dp">—</dd></div><div><dt>Caudal</dt><dd data-r="Q">—</dd></div></dl></div></div></div></section>
+<section class="banda suave"><div class="caja dos"><div><h2>Haz la prueba</h2><p>Con agua, baja la velocidad hasta que el perfil pase de plano a parabólico.</p><p>Cambia el agua por aceite sin tocar nada más y compara el Reynolds.</p></div><div><h2>Cómo se calcula</h2><div class="regla sin"><h3>Número de Reynolds</h3><math display="block"><mrow><mi>Re</mi><mo>=</mo><mfrac><mrow><mi>V</mi><mi>D</mi></mrow><mi>ν</mi></mfrac></mrow></math><p>Compara inercia y viscosidad. En tubería, por debajo de unos 2300 el flujo es laminar.</p></div><div class="regla sin"><h3>Darcy-Weisbach</h3><math display="block"><mrow><msub><mi>h</mi><mtext>f</mtext></msub><mo>=</mo><mi>f</mi><mfrac><mi>L</mi><mi>D</mi></mfrac><mfrac><msup><mi>V</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>g</mi></mrow></mfrac></mrow></math><p>En laminar f = 64/Re. En turbulento, esta herramienta resuelve Colebrook-White.</p></div></div></div></section>
+<section class="banda"><div class="caja"><div class="cab"><h2>Sigue probando</h2></div><div class="utiles cuatro"><a class="util k-electrotecnia" href="../herramientas/potencias.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-triangulo"/></svg></span><span class="tx"><strong class="h3">Triángulo de potencias</strong><span class="p">Compensa la reactiva y mira cuánta corriente te ahorras.</span></span></a><a class="util k-electrotecnia" href="../herramientas/resistencia-color.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-bobina"/></svg></span><span class="tx"><strong class="h3">Código de colores</strong><span class="p">Elige las bandas y lee el valor de la resistencia.</span></span></a><a class="util k-mecanismos" href="../herramientas/engranajes.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-engrane"/></svg></span><span class="tx"><strong class="h3">Engranajes</strong><span class="p">Cambia los dientes y mira cómo giran, con qué par y a qué distancia.</span></span></a><a class="util k-fluidos" href="../herramientas/compuerta.html"><span class="cara"><svg class="pz k-propio " viewBox="0 0 100 100" aria-hidden="true"><use href="#t-nivel"/></svg></span><span class="tx"><strong class="h3">Compuerta sumergida</strong><span class="p">Fuerza del agua y centro de presiones, vertical o inclinada.</span></span></a></div></div></section>
+</main>
+<footer class="pie"><div>
+  <nav aria-label="Pie"><a href="https://www.youtube.com/@IngenieroInquieto">YouTube</a><a href="https://www.tiktok.com/@ingenieroinquieto4">TikTok</a><a href="https://www.instagram.com/ingenieroinquieto/">Instagram</a><a href="https://www.facebook.com/ingenieroinquieto">Facebook</a><a href="../#contacto">Contacto</a></nav>
+  <span>Ingeniero Inquieto. Esta web no usa cookies.</span>
+</div></footer>
+<script src="../aula.js?v=d4d4ee6a"></script>
+<script src="../herramientas/base.js?v=d4d4ee6a"></script>
+<script src="../herramientas/calculos.js?v=d4d4ee6a"></script>
+<script src="../herramientas/dibujos.js?v=d4d4ee6a"></script>
+</body>
+</html>

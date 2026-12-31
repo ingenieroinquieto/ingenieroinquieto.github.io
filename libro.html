@@ -2,58 +2,46 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Libro de dibujo industrial · Ingeniero Inquieto</title>
 <meta name="description" content="Libro de dibujo industrial gratis, 409 páginas: cortes, roscas, uniones, conjuntos, despieces y transmisiones, explicados pieza a pieza.">
 <link rel="canonical" href="https://ingenieroinquieto.github.io/libro.html">
+<meta property="og:title" content="Libro de dibujo industrial · Ingeniero Inquieto">
+<meta property="og:description" content="Libro de dibujo industrial gratis, 409 páginas: cortes, roscas, uniones, conjuntos, despieces y transmisiones, explicados pieza a pieza.">
+<meta property="og:image" content="https://ingenieroinquieto.github.io/img/compartir.jpg">
+<meta property="og:url" content="https://ingenieroinquieto.github.io/libro.html">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icono_app_180.png">
-<link rel="stylesheet" href="estilo.css?v=5">
+<link rel="preload" href="fuentes/titulo800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aula.css?v=d4d4ee6a">
 </head>
 <body>
-<header class="oscura cabecera"><div class="barra caja">
-  <a class="marca" href="./"><img src="img/logotipo.svg" alt="Ingeniero Inquieto"></a>
-  <nav aria-label="Principal"><a href="./#redes">Redes</a><a href="libros/">Libros</a><a href="studio/">Studio</a><a href="./#contacto">Contacto</a></nav>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs></defs></svg>
+<header class="top"><div>
+  <a class="marca" href="./"><img src="img/logotipo_negro.svg" alt="Ingeniero Inquieto, inicio" width="143" height="46"></a>
+  <button class="hambur" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+  <nav class="menu" id="menu" aria-label="Principal"><a href="asignaturas/">Asignaturas</a><a href="herramientas/">Herramientas</a><a href="libros/" aria-current=page>Libros</a><a href="./#canal">Canal</a><a href="studio/">Studio</a><a class="fuerte" href="./#contacto">Escríbeme</a></nav>
 </div></header>
-
 <main>
-<section class="banda naranja arriba"><div class="caja">
-  <h1 class="titular">Dibujo industrial, pieza a pieza</h1>
-  <p class="entrada">Aprende a leer un conjunto, imaginarlo desmontado y dibujar cada pieza. 409 páginas con cinco exámenes completos, gratis.</p>
-  <div class="lamina">
-    <svg id="dibujo" data-conjunto="1" role="img" aria-label="Corte de un conjunto: eje, soporte, rodamiento, tuerca y tapa"></svg>
-    <div class="mando"><label for="despiece">Despiece</label><input id="despiece" type="range" min="0" max="1" step="0.01" value="1"></div>
-    <ol class="piezas"><li><b>1</b>Eje</li><li><b>2</b>Soporte</li><li><b>3</b>Rodamiento</li><li><b>4</b>Tuerca</li><li><b>5</b>Tapa</li></ol>
-  </div>
-  <p class="nota">Mueve el control para montar el conjunto. Fíjate en el rayado: el soporte, la tapa y los aros del rodamiento se cortan; el eje, la tuerca y las bolas se dibujan enteros.</p>
-  <div class="botones"><a class="boton negro" href="dibujo-industrial-ingeniero-inquieto.pdf?v=2" download>Descargar PDF (52 MB)</a><a class="boton linea" href="dibujo-industrial-ingeniero-inquieto.pdf?v=2">Leer en línea</a><a class="boton linea" href="conjuntos/">Practicar los conjuntos en 3D</a></div>
-</div></section>
 
-<section class="banda"><div class="caja">
-  <h2>Qué hay dentro</h2>
-  <ul class="temas">
-    <li class="sube"><h3>Cortes, secciones y roturas</h3><p>Qué se raya, qué no y por dónde conviene cortar.</p></li>
-    <li class="sube"><h3>Roscas</h3><p>Representación, designación y uniones roscadas.</p></li>
-    <li class="sube"><h3>Elementos de unión</h3><p>Tornillos, chavetas, pasadores y soldadura.</p></li>
-    <li class="sube"><h3>Resortes</h3><p>Tipos y cómo se representan.</p></li>
-    <li class="sube"><h3>Transmisión de giro</h3><p>Ejes, engranajes y rodamientos dentro de un conjunto.</p></li>
-    <li class="sube"><h3>Conjuntos y despieces</h3><p>Del plano de conjunto al plano de cada pieza.</p></li>
-  </ul>
-</div></section>
-
-<section class="banda oscura"><div class="caja sube">
-  <h2>¿Has visto una errata?</h2>
-  <p class="entrada">Dime la página y qué falla, y lo reviso. También puedes preguntarme una duda.</p>
-  <a class="boton" href="./?motivo=libro#contacto">Escribirme sobre el libro</a>
-</div></section>
+<section class="banda color k-dibujo"><div class="caja estante"><div class="tomo"><img src="img/libro_dibujo.webp" width="560" height="791" alt="Portada del libro Dibujo industrial"></div>
+<div><h1>Dibujo industrial, pieza a pieza</h1><p>Aprende a leer un conjunto, imaginarlo desmontado y dibujar cada pieza. 409 páginas con cinco exámenes completos, gratis.</p>
+<div class="botones"><a class="boton" href="dibujo-industrial-ingeniero-inquieto.pdf?v=2" download>Descargar PDF (52 MB)</a><a class="boton linea" href="dibujo-industrial-ingeniero-inquieto.pdf?v=2">Leer en línea</a></div></div></div></section>
+<section class="banda"><div class="caja"><div class="cab"><h2>Móntalo tú</h2><p>El soporte, la tapa y los aros del rodamiento se rayan; el eje, la tuerca y las bolas se dibujan enteros.</p></div>
+<div class="lamina"><svg id="dibujo" data-conjunto="1" role="img" aria-label="Corte de un conjunto: eje, soporte, rodamiento, tuerca y tapa"></svg>
+<div class="mando"><label for="despiece">Despiece</label><input id="despiece" type="range" min="0" max="1" step="0.01" value="1"></div>
+<ol class="piezas"><li><b>1</b>Eje</li><li><b>2</b>Soporte</li><li><b>3</b>Rodamiento</li><li><b>4</b>Tuerca</li><li><b>5</b>Tapa</li></ol></div>
+<div class="botones"><a class="boton" href="conjuntos/">Practicar doce conjuntos en 3D</a></div></div></section>
+<section class="banda suave"><div class="caja"><div class="cab"><h2>Qué hay dentro</h2></div><div class="esencial"><div class="regla"><h3>Fundamentos mecánicos</h3><p>Conjuntos, elementos de máquinas, cortes, roscas, transmisión, acotación, tolerancias y rugosidad.</p></div><div class="regla"><h3>Esquemas eléctricos</h3><p>Tipos de esquema, símbolos, marcas y bornes, con esquemas resueltos.</p></div><div class="regla"><h3>Del conjunto al despiece</h3><p>Doce conjuntos resueltos paso a paso, de una bisagra a un reductor.</p></div><div class="regla"><h3>Ajustes resueltos</h3><p>Un método y cinco casos con su esquema de tolerancias.</p></div><div class="regla"><h3>Láminas</h3><p>Los planos de cada pieza, acotados y con cajetín.</p></div><div class="regla"><h3>El examen</h3><p>Preguntas de teoría y cinco exámenes completos.</p></div></div></div></section>
+<section class="banda oscura"><div class="caja"><div class="cab sin"><div><h2>¿Has visto una errata?</h2><p>Dime la página y qué falla, y lo reviso.</p></div><a class="boton" href="./?motivo=libro#contacto">Escribirme sobre el libro</a></div></div></section>
 </main>
-
 <footer class="pie"><div>
   <nav aria-label="Pie"><a href="https://www.youtube.com/@IngenieroInquieto">YouTube</a><a href="https://www.tiktok.com/@ingenieroinquieto4">TikTok</a><a href="https://www.instagram.com/ingenieroinquieto/">Instagram</a><a href="https://www.facebook.com/ingenieroinquieto">Facebook</a><a href="./#contacto">Contacto</a></nav>
   <span>Ingeniero Inquieto. Esta web no usa cookies.</span>
 </div></footer>
-<script src="conjunto.js?v=3"></script>
+<script src="aula.js?v=d4d4ee6a"></script>
+<script src="conjunto.js?v=d4d4ee6a"></script>
 </body>
 </html>
